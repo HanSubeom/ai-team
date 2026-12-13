@@ -5,3 +5,4 @@ Multi-agent assignment solver (in progress).
 - 2026-12-10: hello.py
 - 2026-12-10: profile.py (variables)
 - 2026-12-11: grade.py (if/elif/else)
+- 2026-12-13: multiplication.py (for loop + input check)
