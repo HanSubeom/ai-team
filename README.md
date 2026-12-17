@@ -7,3 +7,4 @@ Multi-agent assignment solver (in progress).
 - 2026-12-11: grade.py (if/elif/else)
 - 2026-12-13: multiplication.py (for loop + input check)
 - 2026-12-15: todo.py (list, append, pop, while loop)
+- 2026-12-17: calculator.py (functions: def, return)
