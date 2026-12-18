@@ -9,3 +9,4 @@ Multi-agent assignment solver (in progress).
 - 2026-12-15: todo.py (list, append, pop, while loop)
 - 2026-12-17: calculator.py (functions: def, return)
 - 2026-12-18: Connected Claude API (hello_claude.py)
+- 2026-12-19: team2.py (researcher -> writer, system prompt)
